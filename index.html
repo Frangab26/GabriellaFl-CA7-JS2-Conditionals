@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <!--Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="Gabby" content="Gabby">
+
+    <title>Bear Hunter Ninja Game</title>
+</head>
+
+<body>
+    <p id="playeroutput"></p>
+    <p id="computeroutput"></p>
+    <p id="winneroutput"></p>
+
+    <script>
+
+     let uname = prompt('Welcome to Bear,Hunter,Ninja! Please provide your name to begin: ');
+     let amessage = `You have entered: ${uname}`;
+
+     alert(`Welcome player ${uname}! let's play!`);
+
+     let playerChoice = prompt(`Pick your role: Bear, Hunter, or Ninja`);
+
+     let computerChoice ="Bear";
+
+     let playerText = "";
+     let computerText = "Computer chose:" + computerChoice;
+     let resultText = "";
+    
+     /*switch*/
+
+     switch (playerChoice) {
+
+        case "Bear":
+     
+     playerText = "You chose: Bear!";
+     break;
+
+      case "Ninja": 
+        playerText ="You chose: Ninja!";
+     break;
+
+     case "Hunter":
+        playerText="You chose:Hunter!";
+        break;
+
+
+        default:
+            playerText ="you chose:" + playerChoice;
+            break;
+
+     }
+    
+     /*If+Else*/
+
+    if (playerChoice === computerChoice){
+        resultText = "it's a tie!"
+    }
+
+    else if (playerChoice === "Hunter") {
+        resultText = "Hunter overpowers the Bear! You are the Winner!";
+    }
+
+    else if (playerChoice === "Ninja") {
+        resultText = "Bear overpowers Ninja! Computer wins...";
+    }
+
+    else{
+        resultText = "No decision made...";
+    }
+     
+    /*HTML output*/
+    
+    document.getElementById("computeroutput").innerHTML = 
+    `Computer picked ${computerChoice}!<br><br>`;
+
+    document.getElementById("playeroutput").innerHTML =
+    `${uname}, You picked ${playerChoice}!<br><br>`;
+
+     document.getElementById("winneroutput").innerHTML = 
+     resultText;
+
+    console.log(`${uname}, You picked ${playerChoice}!`);
+    console.log(`The computer picked ${computerChoice}!`); 
+    console.log (resultText);
+    alert(8 + 3); 
+
+  </script>
+
+ </body>
+
+</html>
